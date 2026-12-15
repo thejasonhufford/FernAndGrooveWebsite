@@ -1,0 +1,291 @@
+{
+  "site": {
+    "name": "Fern & Groove",
+    "tagline": "Plants, vinyl, incense and slow living for a mellow home.",
+    "amazon_tag": "fernandgroove-20"
+  },
+  "categories": [
+    {
+      "slug": "plants",
+      "name": "Plants & planters",
+      "icon": "leaf",
+      "intro": "Easy-going greenery and the pots, hangers and lights that keep it happy. Every pick here forgives a missed watering.",
+      "note": "Pothos and snake plants are toxic to cats and dogs if chewed. Hang them high or pick a pet-safe plant like a spider plant if you have curious animals.",
+      "products": [
+        {
+          "name": "Golden pothos (live plant)",
+          "query": "golden pothos live plant",
+          "blurb": "The classic trailing vine. Grows in most light, tells you it's thirsty by drooping, and bounces back fast.",
+          "badge": "Start here",
+          "img": "pothos.jpg"
+        },
+        {
+          "name": "Snake plant (live plant)",
+          "query": "snake plant live sansevieria",
+          "blurb": "Upright, sculptural and nearly unkillable. Happy in a dim corner and with water every few weeks.",
+          "img": "snake-plant.jpg"
+        },
+        {
+          "name": "Spider plant (live plant)",
+          "query": "spider plant live",
+          "blurb": "A pet-friendly trailer that throws off baby plants you can pot up and give away.",
+          "img": "spider-plant.jpg"
+        },
+        {
+          "name": "Macramé plant hanger set",
+          "query": "macrame plant hanger set",
+          "blurb": "Gets plants up into the light and gives the room that knotted-cord 1970s look.",
+          "img": "macrame-hanger.jpg"
+        },
+        {
+          "name": "Terracotta pots with saucers",
+          "query": "terracotta pots with saucers set",
+          "blurb": "Breathable clay dries out evenly, which helps prevent the root rot that kills most houseplants."
+        },
+        {
+          "name": "Full-spectrum clip-on grow light",
+          "query": "full spectrum clip on grow light",
+          "blurb": "For darker rooms and winter months. Clip it to a shelf and set the timer."
+        },
+        {
+          "name": "Indoor watering can with long spout",
+          "query": "indoor watering can long spout",
+          "blurb": "A narrow spout gets water to the soil, not the leaves or the shelf. Pretty enough to leave out, which means you'll actually use it."
+        },
+        {
+          "name": "Soil moisture meter",
+          "query": "soil moisture meter plants",
+          "blurb": "Push it into the pot and it tells you whether to water or wait. The easiest cure for overwatering."
+        }
+      ],
+      "img": "banner-plants.jpg",
+      "alt": "Snake plant, succulents and a pothos cutting rooting in water on a sunny windowsill"
+    },
+    {
+      "slug": "decor",
+      "name": "Home decor",
+      "icon": "lamp",
+      "intro": "Warm light, natural fibres and a bit of glow. The pieces that turn a room into a place to sink into.",
+      "products": [
+        {
+          "name": "Macramé wall hanging",
+          "query": "macrame wall hanging boho",
+          "blurb": "Instant texture over a bed or sofa, and it pairs with the plant hangers.",
+          "badge": "Start here"
+        },
+        {
+          "name": "Lava lamp",
+          "query": "lava lamp",
+          "blurb": "Slow-moving colour that never gets old. Give it a few hours to warm up and get flowing.",
+          "img": "lava-lamp.jpg"
+        },
+        {
+          "name": "Himalayan salt lamp",
+          "query": "himalayan salt lamp",
+          "blurb": "A soft amber glow for evenings, more mood than a lamp you read by.",
+          "img": "salt-lamp.jpg"
+        },
+        {
+          "name": "Mandala tapestry",
+          "query": "mandala tapestry wall hanging",
+          "blurb": "Covers a big blank wall for very little money. It also works as a bedspread or a door curtain."
+        },
+        {
+          "name": "Rattan pendant lamp shade",
+          "query": "rattan pendant lamp shade",
+          "blurb": "Throws patterned shadows across the ceiling. An easy swap for a plain shade."
+        },
+        {
+          "name": "Braided jute rug",
+          "query": "braided jute rug",
+          "blurb": "Earthy, hard-wearing and grounding underfoot in a listening corner."
+        },
+        {
+          "name": "Chunky knit throw blanket",
+          "query": "chunky knit throw blanket",
+          "blurb": "A big, soft, textured throw for the couch or the floor cushion by the turntable. Pick an earthy mustard, rust or olive."
+        }
+      ],
+      "img": "banner-decor.jpg",
+      "alt": "Glazed ceramic jars and earthenware pots"
+    },
+    {
+      "slug": "incense",
+      "name": "Incense",
+      "icon": "smoke",
+      "intro": "From the blue box everyone knows to quieter Japanese blends, plus the holders that catch the ash.",
+      "note": "Burn incense on a heat-safe holder, away from curtains and plants, with a window cracked, and never leave it unattended.",
+      "products": [
+        {
+          "name": "Satya Nag Champa",
+          "query": "satya nag champa incense",
+          "blurb": "Sweet, warm and instantly familiar. The scent of every record shop and head shop you've loved.",
+          "badge": "Start here"
+        },
+        {
+          "name": "Shoyeido daily Japanese incense",
+          "query": "shoyeido daily incense",
+          "blurb": "Thinner, cleaner-burning sticks with less smoke. Good for small rooms."
+        },
+        {
+          "name": "Palo santo sticks",
+          "query": "palo santo sticks sustainably harvested",
+          "blurb": "Woody and a little citrusy. Look for listings that say the wood was harvested from fallen trees."
+        },
+        {
+          "name": "Ceramic incense holder with ash catcher",
+          "query": "ceramic incense holder ash catcher",
+          "blurb": "A long tray catches every bit of ash so your shelf stays clean."
+        },
+        {
+          "name": "Backflow incense burner and cones",
+          "query": "backflow incense burner cones",
+          "blurb": "The smoke pours down like a waterfall. Mesmerising on a coffee table."
+        }
+      ],
+      "img": "banner-incense.jpg",
+      "alt": "A burning incense stick with curling smoke"
+    },
+    {
+      "slug": "candles",
+      "name": "Candles",
+      "icon": "candle",
+      "intro": "Soft flicker for slow evenings: clean-burning soy and beeswax, earthy scents and the holders that set them off.",
+      "note": "Keep candles on a heat-safe surface away from plants, curtains and pets, trim the wick to about a quarter inch before lighting, and blow them out before you leave the room.",
+      "products": [
+        {
+          "name": "Soy candle, sandalwood or patchouli",
+          "query": "soy candle sandalwood patchouli",
+          "blurb": "Warm, woody scents that sit nicely alongside incense without fighting it.",
+          "badge": "Start here"
+        },
+        {
+          "name": "Beeswax pillar candles",
+          "query": "beeswax pillar candles",
+          "blurb": "Honey-coloured with a faint natural sweetness, and they burn slowly."
+        },
+        {
+          "name": "Hand-dipped taper candles",
+          "query": "hand dipped taper candles earth tones",
+          "blurb": "Mustard, rust and olive tapers look straight out of 1972 on a dinner table.",
+          "img": "taper-candles.jpg"
+        },
+        {
+          "name": "Brass taper candle holders",
+          "query": "brass taper candle holders vintage",
+          "blurb": "Mix heights on a shelf next to the record player for a thrift-store-find look."
+        },
+        {
+          "name": "Moroccan-style lantern",
+          "query": "moroccan lantern candle holder",
+          "blurb": "Cut-metal panels cast patterned light across the walls, like the rattan shade but for candles."
+        },
+        {
+          "name": "Wick trimmer and snuffer set",
+          "query": "candle wick trimmer snuffer set",
+          "blurb": "A trimmed wick means less soot and a longer burn. The snuffer puts it out without smoke."
+        },
+        {
+          "name": "Flameless LED pillar candles",
+          "query": "flameless led pillar candles remote timer",
+          "blurb": "Real wax, no flame. The safe choice near dry garlands, curtains, curious cats and anywhere you might forget to blow one out."
+        }
+      ],
+      "img": "banner-candles.jpg",
+      "alt": "Bundles of hand-dipped beeswax taper candles"
+    },
+    {
+      "slug": "records",
+      "name": "Records",
+      "icon": "vinyl",
+      "intro": "Albums that sound like a sunny afternoon. Start a collection with records you'll flip over again and again.",
+      "products": [
+        {
+          "name": "Fleetwood Mac, Rumours (LP)",
+          "query": "fleetwood mac rumours vinyl",
+          "blurb": "Not a dud on it. The record that convinces people vinyl is worth it.",
+          "badge": "Start here"
+        },
+        {
+          "name": "Joni Mitchell, Blue (LP)",
+          "query": "joni mitchell blue vinyl",
+          "blurb": "Spare, honest and perfect for a quiet evening with the lamps low."
+        },
+        {
+          "name": "Crosby, Stills & Nash (LP)",
+          "query": "crosby stills nash debut vinyl",
+          "blurb": "Harmonies made for warm speakers and open windows."
+        },
+        {
+          "name": "Bob Marley & the Wailers, Legend (LP)",
+          "query": "bob marley legend vinyl",
+          "blurb": "A greatest-hits record that plays like an album. Easy to put on for anyone."
+        },
+        {
+          "name": "Pink Floyd, The Dark Side of the Moon (LP)",
+          "query": "pink floyd dark side of the moon vinyl",
+          "blurb": "Made to be heard start to finish. Lights off, lava lamp on."
+        },
+        {
+          "name": "Khruangbin, Con Todo El Mundo (LP)",
+          "query": "khruangbin con todo el mundo vinyl",
+          "blurb": "Modern, groovy and psychedelic. A good bridge between old and new."
+        },
+        {
+          "name": "Wooden record storage crate",
+          "query": "wooden vinyl record storage crate",
+          "blurb": "Keeps LPs upright, the way they like to be stored, and looks right at home on a low shelf or the floor."
+        },
+        {
+          "name": "Outer record sleeves",
+          "query": "vinyl record outer sleeves 12 inch",
+          "blurb": "Clear sleeves that protect album covers from scuffs and ring wear. A small, useful add-on for any record gift."
+        }
+      ],
+      "img": "banner-records.jpg",
+      "alt": "Shelves of vinyl records sorted alphabetically"
+    },
+    {
+      "slug": "record-players",
+      "name": "Record players",
+      "icon": "turntable",
+      "intro": "Turntables and speakers sorted by how deep you want to go, from plug-and-play to proper hi-fi.",
+      "note": "Avoid all-in-one suitcase players with built-in speakers if you care about your records. A cheap stylus and heavy tracking can wear grooves faster.",
+      "products": [
+        {
+          "name": "Audio-Technica AT-LP60X",
+          "query": "audio-technica at-lp60x",
+          "blurb": "Fully automatic: press start and the arm does the rest. The easy first turntable.",
+          "badge": "Start here"
+        },
+        {
+          "name": "Fluance RT81",
+          "query": "fluance rt81 turntable",
+          "blurb": "A real wood plinth and a manual arm. A step up in sound for not much more."
+        },
+        {
+          "name": "Audio-Technica AT-LP120XUSB",
+          "query": "audio-technica at-lp120xusb",
+          "blurb": "Direct drive with adjustable everything, plus USB for digitising your records."
+        },
+        {
+          "name": "Pro-Ject Debut Carbon EVO",
+          "query": "pro-ject debut carbon evo",
+          "blurb": "Where entry-level hi-fi starts. A carbon tonearm and very low noise."
+        },
+        {
+          "name": "Edifier R1280T powered speakers",
+          "query": "edifier r1280t powered bookshelf speakers",
+          "blurb": "Wood-finish bookshelf speakers with the amp built in. Plug a turntable with a preamp straight in."
+        },
+        {
+          "name": "Record cleaning brush",
+          "query": "carbon fiber vinyl record cleaning brush",
+          "blurb": "A quick sweep before each play keeps dust out of the grooves and off the stylus."
+        }
+      ],
+      "img": "banner-record-players.jpg",
+      "alt": "A turntable in a candlelit room full of plants"
+    }
+  ]
+}
