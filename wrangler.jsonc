@@ -1,0 +1,14 @@
+{
+  // Cloudflare deploy settings. The site is built into dist/ by build.py,
+  // then Cloudflare serves dist/ as a plain static website.
+  "name": "fernandgroovewebsite",
+  "compatibility_date": "2026-12-01",
+  "build": {
+    "command": "python3 build.py"
+  },
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
