@@ -18,6 +18,10 @@ To use a different Amazon Associates tag (the default is `fernandgroove-20`):
 AMAZON_TAG=yourtag-20 python3 build.py
 ```
 
+## Hosting
+
+The site is hosted on Cloudflare. `wrangler.jsonc` tells Cloudflare to run `python3 build.py` and serve the `dist/` folder. Every change pushed to `main` redeploys the site automatically.
+
 ## What's in here
 
 - `products.json`: the product picks and categories
