@@ -2,14 +2,14 @@
 
 Static 1970s-style Amazon Associates site: "Plants, vinyl, incense and slow living for a mellow home."
 
-## Status (updated 2026-12-14)
+## Status (updated 2026-12-16)
 
 | Item | Status |
 |---|---|
 | Domain | fernandgroove.com |
 | Site | Live |
-| Hosting | **TBD: ask Jason (provider, plan, monthly/annual cost)** |
-| Domain registrar and renewal date/cost | **TBD: ask Jason** |
+| Hosting | Cloudflare Workers (static assets), auto-deploys from GitHub repo thejasonhufford/FernAndGrooveWebsite on every push to main. Free plan, $0. |
+| Domain registrar and renewal date/cost | $11.17/year. **Registrar and renewal date: ask Jason** |
 | Amazon Associates tag | fernandgroove-20 |
 | Associates 180-day window | Started 2026-12-14. Deadline about **2027-06-12** (180 days). Need **3 qualifying sales** by then or the account closes. Confirm the exact date in Associates Central. |
 | Qualifying sales so far | **0 (ask Jason for updates)** |
@@ -26,10 +26,10 @@ Affiliate income is surplus, never budgeted income. Budget decisions happen in t
 
 | Cost | Amount | Frequency | Notes |
 |---|---|---|---|
-| Domain | TBD | yearly | |
-| Hosting | TBD | | |
+| Domain (fernandgroove.com) | $11.17 | yearly | |
+| Hosting (Cloudflare Workers) | $0 | free plan | |
 
-Net position to date: TBD until costs are filled in.
+Net position to date: -$11.17 (one year of domain; no earnings yet).
 
 ## Source
 
@@ -60,8 +60,8 @@ The three new guides reuse category banner photos. A unique photo for each would
 
 ## Open items
 
-- Fill in hosting, registrar and costs.
-- Deploy the 2026-12-14 content update (3 new guides, 6 new products).
+- Confirm domain registrar and renewal date.
+- Attach fernandgroove.com (and www) to the Worker under Settings > Domains & Routes. Future content changes go to the GitHub repo.
 - Seasonal guides should come down or be refreshed after the holidays; gift guides can be reworked for Valentine's Day and Mother's Day before the June deadline.
 - Traffic: share the new gift guides (Pinterest, Reddit communities where allowed, friends) since the first 3 sales need real visitors.
 - Optional: add Google Search Console and a simple analytics tool.
@@ -69,3 +69,4 @@ The three new guides reuse category banner photos. A unique photo for each would
 ## Changelog
 
 - 2026-12-14: Added 3 guides (cozy winter evening, record lover gifts, plant people gifts) and 6 products (watering can, moisture meter, knit throw, flameless LED candles, record crate, outer sleeves). Created overview.md.
+- 2026-12-16: Recorded hosting (Cloudflare Workers, free) and domain cost ($11.17/year).
