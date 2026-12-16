@@ -9,7 +9,7 @@ Static 1970s-style Amazon Associates site: "Plants, vinyl, incense and slow livi
 | Domain | fernandgroove.com |
 | Site | Live |
 | Hosting | Cloudflare Workers (static assets), auto-deploys from GitHub repo thejasonhufford/FernAndGrooveWebsite on every push to main. Free plan, $0. |
-| Domain registrar and renewal date/cost | $11.17/year. **Registrar and renewal date: ask Jason** |
+| Domain registrar and renewal date/cost | Cloudflare Registrar, bought 2026-12-14, renews **2027-12-14**, $11.17/year |
 | Amazon Associates tag | fernandgroove-20 |
 | Associates 180-day window | Started 2026-12-14. Deadline about **2027-06-12** (180 days). Need **3 qualifying sales** by then or the account closes. Confirm the exact date in Associates Central. |
 | Qualifying sales so far | **0 (ask Jason for updates)** |
@@ -60,7 +60,6 @@ The three new guides reuse category banner photos. A unique photo for each would
 
 ## Open items
 
-- Confirm domain registrar and renewal date.
 - Attach fernandgroove.com (and www) to the Worker under Settings > Domains & Routes. Future content changes go to the GitHub repo.
 - Seasonal guides should come down or be refreshed after the holidays; gift guides can be reworked for Valentine's Day and Mother's Day before the June deadline.
 - Traffic: share the new gift guides (Pinterest, Reddit communities where allowed, friends) since the first 3 sales need real visitors.
@@ -69,4 +68,4 @@ The three new guides reuse category banner photos. A unique photo for each would
 ## Changelog
 
 - 2026-12-14: Added 3 guides (cozy winter evening, record lover gifts, plant people gifts) and 6 products (watering can, moisture meter, knit throw, flameless LED candles, record crate, outer sleeves). Created overview.md.
-- 2026-12-16: Recorded hosting (Cloudflare Workers, free) and domain cost ($11.17/year).
+- 2026-12-16: Recorded hosting (Cloudflare Workers, free) and domain (Cloudflare Registrar, $11.17/year, renews 2027-12-14).
