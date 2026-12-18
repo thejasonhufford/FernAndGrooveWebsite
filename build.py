@@ -61,6 +61,7 @@ def page(title, body, current=None, desc=""):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Shrikhand&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head><body>
 <nav><div class="wrap"><a class="logo" href="index.html">{e(site['name'])}</a><div class="links">{links}</div></div></nav>
 {body}
@@ -91,6 +92,9 @@ def build():
     os.makedirs(DIST)
     shutil.copy(os.path.join(ROOT, "static", "style.css"), DIST)
     shutil.copytree(os.path.join(ROOT, "static", "img"), os.path.join(DIST, "img"))
+    # favicon, apple-touch-icon and other files served from the site root
+    for f in os.listdir(os.path.join(ROOT, "static", "root")):
+        shutil.copy(os.path.join(ROOT, "static", "root", f), DIST)
 
     tiles = "".join(
         f'<a href="{c["slug"]}.html">{ICONS[c["icon"]]}{e(c["name"])}<span>{len(c["products"])} picks</span></a>'
@@ -146,6 +150,20 @@ def build():
 <p>Prices and availability change often, so this site doesn't list prices. Check the current price on Amazon before you buy.</p>
 <p>Lifestyle and plant photos are from Pexels and show the general type of item, not the exact product sold on Amazon.</p></div></section>"""
     open(os.path.join(DIST, "disclosure.html"), "w").write(page(f"Disclosure | {site['name']}", disc))
+
+    nf = """<section class="band"><div class="wrap prose"><h1>Page not found</h1>
+<p>That page has wandered off, like a stylus skipping a groove. Try the home page or the guides.</p>
+<div class="row"><a class="btn" href="/">Home</a><a class="btn ghost" href="/guides">Guides</a></div></div></section>"""
+    open(os.path.join(DIST, "404.html"), "w").write(page(f"Page not found | {site['name']}", nf))
+
+    # sitemap.xml and robots.txt. Cloudflare serves pages without .html
+    # (html_handling: auto-trailing-slash), so the sitemap lists those clean URLs.
+    base = site["url"].rstrip("/")
+    pages = sorted(f[:-5] for f in os.listdir(DIST) if f.endswith(".html") and f != "404.html")
+    urls = "".join(f"<url><loc>{base}/{'' if p == 'index' else p}</loc></url>\n" for p in pages)
+    open(os.path.join(DIST, "sitemap.xml"), "w").write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")
+    open(os.path.join(DIST, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\n")
     print("Built", len(os.listdir(DIST)), "files in", DIST)
 
 if __name__ == "__main__":
