@@ -106,7 +106,8 @@ def build():
         ("Light one stick", "Nag champa in a long ash catcher, window cracked, then drop the needle."),
     ]
     home = f"""<header class="band hero"><div class="wrap">
-<div><h1>Good plants, warm light, records on repeat</h1>
+<div><img class="brandlogo" src="img/logo-main.webp" alt="Fern &amp; Groove" width="720" height="565">
+<h1>Good plants, warm light, records on repeat</h1>
 <p>Hand-picked houseplants, boho decor, incense, candles and vinyl gear for a slower, groovier home. Everything here is something we'd put in our own listening corner.</p>
 <div class="row"><a class="btn" href="record-players.html">Find a turntable</a><a class="btn ghost" href="plants.html">Browse plants</a></div></div>
 <img class="heroimg" src="img/hero-listening-corner.jpg" alt="A walnut turntable on a cane-front sideboard beside a fern and a glowing mushroom lamp, under a fringed pendant light" width="900" height="1200"></div></header>

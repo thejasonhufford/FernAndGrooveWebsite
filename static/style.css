@@ -26,6 +26,7 @@ nav .links a:hover,nav .links a[aria-current]{border-color:var(--sun)}
 .hero{background:var(--sun);color:#2b1a0f}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
 .hero p{font-size:19px;max-width:32em}
+.brandlogo{display:block;width:min(100%,340px);height:auto;margin:0 0 18px;filter:drop-shadow(0 6px 14px rgb(43 26 15/.18))}
 .hero svg{width:100%;height:auto;display:block}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--orange);color:#fff;font-weight:800;text-decoration:none}
