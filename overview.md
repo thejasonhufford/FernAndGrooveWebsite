@@ -2,34 +2,22 @@
 
 Static 1970s-style Amazon Associates site: "Plants, vinyl, incense and slow living for a mellow home."
 
-## Status (updated 2026-12-14)
+## Status (updated 2026-12-17)
 
 | Item | Status |
 |---|---|
 | Domain | fernandgroove.com |
 | Site | Live |
-| Hosting | **TBD: ask Jason (provider, plan, monthly/annual cost)** |
-| Domain registrar and renewal date/cost | **TBD: ask Jason** |
+| Hosting | Cloudflare. Every push to `main` builds and deploys automatically. Don't upload files by hand: a manual upload replaces the GitHub build. |
+| Domain registrar and renewal date | **TBD: ask Jason** |
 | Amazon Associates tag | fernandgroove-20 |
 | Associates 180-day window | Started 2026-12-14. Deadline about **2027-06-12** (180 days). Need **3 qualifying sales** by then or the account closes. Confirm the exact date in Associates Central. |
-| Qualifying sales so far | **0 (ask Jason for updates)** |
 
 Note: purchases by you, family or anyone in your household through your own links don't count and break the Associates rules. Sales have to come from real visitors.
 
-## Earnings and costs
+## Earnings, costs and sales
 
-Affiliate income is surplus, never budgeted income. Budget decisions happen in the Finance project. At each payout, set aside money for taxes (likely self-employment income with no withholding; confirm with a tax pro).
-
-| Date | Clicks | Orders | Earnings | Payout | Notes |
-|---|---|---|---|---|---|
-| (none yet) | | | | | |
-
-| Cost | Amount | Frequency | Notes |
-|---|---|---|---|
-| Domain | TBD | yearly | |
-| Hosting | TBD | | |
-
-Net position to date: TBD until costs are filled in.
+This repo is public, so earnings, costs and sales counts are not kept here. They live in the private Finance project.
 
 ## Source
 
@@ -60,12 +48,12 @@ The three new guides reuse category banner photos. A unique photo for each would
 
 ## Open items
 
-- Fill in hosting, registrar and costs.
-- Deploy the 2026-12-14 content update (3 new guides, 6 new products).
+- Note the domain registrar and renewal date.
 - Seasonal guides should come down or be refreshed after the holidays; gift guides can be reworked for Valentine's Day and Mother's Day before the June deadline.
 - Traffic: share the new gift guides (Pinterest, Reddit communities where allowed, friends) since the first 3 sales need real visitors.
 - Optional: add Google Search Console and a simple analytics tool.
 
 ## Changelog
 
+- 2026-12-17: Removed a stray source zip from the repo. Moved earnings and costs out of this public file into the Finance project. Optional Pinterest verification setting proposed in PR #3.
 - 2026-12-14: Added 3 guides (cozy winter evening, record lover gifts, plant people gifts) and 6 products (watering can, moisture meter, knit throw, flameless LED candles, record crate, outer sleeves). Created overview.md.
