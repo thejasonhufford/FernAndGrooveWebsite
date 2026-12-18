@@ -18,6 +18,10 @@ To use a different Amazon Associates tag (the default is `fernandgroove-20`):
 AMAZON_TAG=yourtag-20 python3 build.py
 ```
 
+## Pinterest
+
+To claim the site on Pinterest, paste the code from Pinterest's HTML tag (the part inside `content="..."`) into `pinterest_verify` in the `site` section of `products.json`. Every page then carries the tag. Leave it empty to leave it out.
+
 ## Hosting
 
 The site is hosted on Cloudflare. `wrangler.jsonc` tells Cloudflare to run `python3 build.py` and serve the `dist/` folder. Every change pushed to `main` redeploys the site automatically.

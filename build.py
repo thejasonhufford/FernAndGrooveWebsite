@@ -12,6 +12,8 @@ data = json.load(open(os.path.join(ROOT, "products.json")))
 site, cats = data["site"], data["categories"]
 guides = json.load(open(os.path.join(ROOT, "guides.json")))
 TAG = os.environ.get("AMAZON_TAG", site["amazon_tag"])
+# Pinterest site claim: paste the content="..." value from Pinterest into products.json -> site.pinterest_verify
+PIN_META = f'\n<meta name="p:domain_verify" content="{html.escape(site["pinterest_verify"])}"/>' if site.get("pinterest_verify") else ""
 e = html.escape
 
 ICONS = {
@@ -55,7 +57,7 @@ def page(title, body, current=None, desc=""):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
 <meta name="claude:search" content="A groovy, 1970s-styled affiliate shop guide for houseplants, boho home decor, incense, candles, vinyl records and record players. Visitors browse curated picks by category and follow links to buy on Amazon. Warm mustard, orange, plum and olive colours with warm lifestyle photos.">
-<meta name="description" content="{e(desc or site['tagline'])}">
+<meta name="description" content="{e(desc or site['tagline'])}">{PIN_META}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Shrikhand&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
