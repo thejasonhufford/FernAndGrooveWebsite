@@ -14,6 +14,18 @@ guides = json.load(open(os.path.join(ROOT, "guides.json")))
 TAG = os.environ.get("AMAZON_TAG", site["amazon_tag"])
 # Pinterest site claim: paste the content="..." value from Pinterest into products.json -> site.pinterest_verify
 PIN_META = f'\n<meta name="p:domain_verify" content="{html.escape(site["pinterest_verify"])}"/>' if site.get("pinterest_verify") else ""
+# Per-channel Amazon tracking IDs. A visitor who arrives with ?src=pin or ?src=ig
+# (set in pin links and the Instagram bio link) gets that channel's tag on every
+# Amazon link for the rest of the visit. Everyone else keeps the default TAG.
+CHANNEL_TAGS = site.get("channel_tags", {})
+CHANNEL_JS = ("""<script>(function(){var m=%s,d=%s,s=null;
+try{s=new URLSearchParams(location.search).get("src")}catch(e){}
+if(s&&m[s]){try{sessionStorage.setItem("fg_src",s)}catch(e){}}
+else{try{s=sessionStorage.getItem("fg_src")}catch(e){s=null}}
+if(!s||!m[s])return;
+document.querySelectorAll('a[href*="amazon.com"]').forEach(function(a){try{var u=new URL(a.href);
+if(u.searchParams.get("tag")===d){u.searchParams.set("tag",m[s]);a.href=u.toString()}}catch(e){}});
+})();</script>""" % (json.dumps(CHANNEL_TAGS), json.dumps(TAG))) if CHANNEL_TAGS else ""
 e = html.escape
 
 ICONS = {
@@ -69,6 +81,7 @@ def page(title, body, current=None, desc=""):
 <p><b>{e(site['name'])}</b>: {e(site['tagline'])}</p>
 <p>As an Amazon Associate I earn from qualifying purchases. <a href="disclosure.html">How this site makes money</a></p>
 </div></footer>
+{CHANNEL_JS}
 </body></html>"""
 
 def md(t):
