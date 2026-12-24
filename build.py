@@ -169,6 +169,27 @@ def build():
 <div class="row"><a class="btn" href="/">Home</a><a class="btn ghost" href="/guides">Guides</a></div></div></section>"""
     open(os.path.join(DIST, "404.html"), "w").write(page(f"Page not found | {site['name']}", nf))
 
+    # Clean URLs and canonical tags. Cloudflare serves /plants for plants.html and redirects the
+    # .html form, so internal links point straight at the clean URL (no redirect hop), and every
+    # page names its one official address so ?src= tracking links and .html variants aren't
+    # treated as duplicates by search engines. Assets become root-relative so the 404 page works
+    # at any depth.
+    base_url = site["url"].rstrip("/")
+    def clean(m):
+        slug, frag = m.group(1), m.group(2) or ""
+        return f'href="/{"" if slug == "index" else slug}{frag}"'
+    for f in os.listdir(DIST):
+        if not f.endswith(".html"): continue
+        p = os.path.join(DIST, f); h = open(p).read()
+        h = re.sub(r'href="([\w-]+)\.html(#[^"]*)?"', clean, h)
+        h = h.replace('href="style.css"', 'href="/style.css"').replace('src="img/', 'src="/img/')
+        if f != "404.html":
+            slug = f[:-5]
+            h = h.replace("</head>", f'<link rel="canonical" href="{base_url}/{"" if slug == "index" else slug}">\n</head>', 1)
+        else:
+            h = h.replace("</head>", '<meta name="robots" content="noindex">\n</head>', 1)
+        open(p, "w").write(h)
+
     # sitemap.xml and robots.txt. Cloudflare serves pages without .html
     # (html_handling: auto-trailing-slash), so the sitemap lists those clean URLs.
     base = site["url"].rstrip("/")
