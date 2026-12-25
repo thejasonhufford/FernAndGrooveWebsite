@@ -126,8 +126,11 @@ def build():
 <div><img class="brandlogo" src="img/logo-main.webp" alt="Fern &amp; Groove" width="720" height="565">
 <h1>Good plants, warm light, records on repeat</h1>
 <p>Hand-picked houseplants, boho decor, incense, candles and vinyl gear for a slower, groovier home. Everything here is something we'd put in our own listening corner.</p>
-<div class="row"><a class="btn" href="record-players.html">Find a turntable</a><a class="btn ghost" href="plants.html">Browse plants</a></div></div>
-<img class="heroimg" src="img/hero-listening-corner.jpg" alt="A walnut turntable on a cane-front sideboard beside a fern and a glowing mushroom lamp, under a fringed pendant light" width="900" height="1200"></div></header>
+<div class="row"><a class="btn" href="plants.html">Start with a plant</a><a class="btn ghost" href="record-players.html">Find a turntable</a></div></div>
+<img class="heroimg" src="img/hero-sunroom.jpg" alt="A plant-filled 70s sunroom with a rattan peacock chair, a big monstera and paper lanterns, and a record spinning while rain falls outside" width="900" height="1200"></div></header>
+<section class="band"><div class="wrap"><h2>A fresh start for the new year</h2>
+<p>Short grey days are the best time to bring something green inside. Start with one easy, low-light plant, give your listening corner a reset, and keep the evenings slow until spring.</p>
+<div class="row"><a class="btn" href="low-light-plants.html">Low-light plants</a><a class="btn ghost" href="cozy-winter-evening.html">A cozy winter night in</a></div></div></section>
 <section class="band"><div class="wrap"><h2>Wander by vibe</h2><div class="cats">{tiles}</div>
 <p class="sample">Picks are chosen for the vibe. Check current prices on Amazon.</p></div></section>
 <section class="band guide"><div class="wrap"><h2>Build a listening corner in an afternoon</h2>
@@ -146,7 +149,7 @@ def build():
             page(f"{c['name']} | {site['name']}", body, c["slug"], c["intro"]))
 
     gi = f"""<header class="band hero"><div class="wrap"><div><h1>Guides</h1>
-<p>Plain-spoken how-tos for records, plants and a cozy, slow-living home.</p></div><img class="heroimg sq" src="img/banner-guides.jpg" alt="A turntable in a candlelit room with a celestial tapestry and leafy houseplants" width="900" height="900"></div></header>
+<p>Plain-spoken how-tos for records, plants and a cozy, slow-living home.</p></div><img class="heroimg sq" src="img/banner-guides-lake.jpg" alt="A record player, a portable CD player and a steaming mug by a big window looking out on a foggy lake and a wooden dock" width="900" height="900"></div></header>
 <section class="band"><div class="wrap"><div class="guides">{''.join(guide_card(g) for g in guides)}</div></div></section>"""
     open(os.path.join(DIST, "guides.html"), "w").write(page(f"Guides | {site['name']}", gi, "guides"))
     for g in guides:

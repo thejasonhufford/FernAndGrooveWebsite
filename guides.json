@@ -1,92 +1,49 @@
 [
   {
-    "slug": "gifts-for-record-lovers",
-    "icon": "vinyl",
-    "title": "Gifts for the record lover in your life",
-    "summary": "Thoughtful gifts for someone just getting into vinyl and for the collector who has everything, plus a few small add-ons that always get used.",
-    "sections": [
-      {
-        "h": "Start with where they are",
-        "p": [
-          "Before you buy, figure out which camp they're in. Someone who doesn't own a turntable yet needs a complete, easy setup. Someone who already plays records every weekend will be happier with an album, a care item or something to store their collection in. If you're not sure, look for a turntable in their living room next time you visit."
-        ]
-      },
-      {
-        "h": "For someone starting from zero",
-        "p": [
-          "The simplest gift is a turntable with a built-in preamp plus a pair of powered speakers, so they can unbox it and play a record the same evening. The [[Audio-Technica AT-LP60X|audio-technica at-lp60x]] is fully automatic, which takes the nerves out of dropping the needle. Pair it with [[Edifier R1280T powered speakers|edifier r1280t powered bookshelf speakers]] and you've covered everything.",
-          "If you want something a step up that they'll grow with, the [[Fluance RT81|fluance rt81 turntable]] is a manual deck with a built-in preamp and a warm wood finish that fits a 70s room. Our [turntable setup guide](first-turntable-setup.html) is worth sending along with it.",
-          "One thing to skip: all-in-one suitcase players with speakers built into the lid. They look charming, but the heavy tonearm and cheap stylus can wear records faster, which is the opposite of what a new collector wants."
-        ]
-      },
-      {
-        "h": "For the collector who has everything",
-        "p": [
-          "An album is always welcome, but check their shelves first so you don't double up. Safe bets that many collections are missing: [[Joni Mitchell, Blue|joni mitchell blue vinyl]], [[Crosby, Stills & Nash|crosby stills nash debut vinyl]] and, for someone who likes newer music with a vintage feel, [[Khruangbin, Con Todo El Mundo|khruangbin con todo el mundo vinyl]].",
-          "Storage is the gift collectors rarely buy for themselves. A [[wooden record storage crate|wooden vinyl record storage crate]] keeps LPs standing upright, which is how they should be stored, and it doubles as decor."
-        ]
-      },
-      {
-        "h": "Small add-ons that always get used",
-        "p": [
-          "A [[carbon fiber record brush|carbon fiber vinyl record cleaning brush]] for a quick sweep before each side. A pack of [[outer record sleeves|vinyl record outer sleeves 12 inch]] to protect album covers from shelf wear. Both make good stocking stuffers or a little extra tucked in with a bigger gift."
-        ]
-      },
-      {
-        "h": "A note on care and placement",
-        "p": [
-          "If you're setting up a turntable as a surprise, keep it away from radiators, space heaters and sunny windows. Heat warps records, and winter is when most of us crank the heat. A solid, level surface away from the speakers will stop the needle skipping.",
-          "Delivery times vary a lot in December, so check the delivery date shown on Amazon before you order. More ideas are on our [records](records.html) and [record players](record-players.html) pages."
-        ]
-      }
-    ],
-    "img": "banner-records.jpg",
-    "alt": "Shelves of vinyl records sorted alphabetically"
-  },
-  {
-    "slug": "gifts-for-plant-lovers",
+    "slug": "low-light-plants",
     "icon": "leaf",
-    "title": "Gifts for plant people (with pet-safe picks)",
-    "summary": "Easy plants, useful tools and pretty planters for the plant lover on your list, plus which holiday plants to keep away from cats and dogs.",
+    "title": "Low-light houseplants that are hard to kill",
+    "summary": "Six forgiving plants for dim rooms, how to tell if they're happy, and which ones are safe around cats and dogs.",
     "sections": [
       {
-        "h": "Gifting a live plant in winter",
+        "h": "First, what counts as low light",
         "p": [
-          "Live plants shipped in freezing weather can arrive chilled or damaged. If you're ordering one in winter, check the listing for cold-weather packaging, have it sent somewhere it won't sit on a cold doorstep, and unbox it as soon as it arrives. If that's not practical, gift a planter, a hanger or a tool instead. Plant people always find something to put in a nice pot."
+          "Low light doesn't mean no light. It means a spot a few feet back from a window, a north-facing room, or a corner that never gets direct sun. A simple test: if you can comfortably read a book there during the day without a lamp, most of the plants below will cope. In a truly windowless room, add a [[full-spectrum grow light|full spectrum clip on grow light]] on a timer."
         ]
       },
       {
-        "h": "Easy plants that make good gifts",
+        "h": "The six we'd start with",
         "p": [
-          "**[[Spider plant|spider plant live]].** Cheerful, fast-growing and listed as non-toxic to cats and dogs by the ASPCA. The safest choice if you don't know whether they have pets.",
-          "**[[Golden pothos|golden pothos live plant]].** The easiest trailing plant there is, and great for beginners. Toxic to pets if chewed, so pick it for someone without animals or plan to hang it high.",
-          "**[[Snake plant|snake plant live sansevieria]].** Handsome, upright and almost impossible to overwater if you leave it alone. Also toxic to pets."
+          "**[[Golden pothos|golden pothos live plant]].** The easiest trailing vine there is. It droops when it's thirsty and perks up within hours of a drink, so it basically tells you what it needs. Toxic to pets if chewed.",
+          "**[[Snake plant|snake plant live sansevieria]].** Stiff, upright leaves that look good on the floor or a low stand. It stores water in its leaves, so it would rather be ignored than fussed over. Water every two to four weeks and let the soil dry out completely between drinks. Toxic to pets.",
+          "**ZZ plant.** Glossy and nearly indestructible, with roots that store water like a snake plant's. It's slow-growing in low light, which also means it stays tidy. Toxic to pets.",
+          "**[[Spider plant|spider plant live]].** Arching striped leaves and little hanging plantlets you can snip and root in water. Safe for cats and dogs, which makes it the go-to if you have animals.",
+          "**Cast iron plant.** Named for how much neglect it takes. Dark, broad leaves and very slow growth. Also listed as non-toxic to cats and dogs.",
+          "**Peace lily.** White flowers even in fairly low light, and like pothos it droops dramatically when dry. Toxic to pets."
         ]
       },
       {
-        "h": "Tools and pots they'll use every week",
+        "h": "Watering: the mistake that kills most plants",
         "p": [
-          "A [[long-spout watering can|indoor watering can long spout]] is one of those things plant people rarely buy for themselves, and it makes watering shelves and hanging plants much tidier.",
-          "A [[soil moisture meter|soil moisture meter plants]] is a great pick for a beginner. Overwatering kills more houseplants than anything else, and this takes the guessing out of it.",
-          "[[Terracotta pots with saucers|terracotta pots with saucers set]] are always useful, and a [[macramé hanger set|macrame plant hanger set]] gets plants up off the floor and out of reach of pets. For someone in a dark apartment, a [[clip-on grow light|full spectrum clip on grow light]] can make the difference between a plant that survives winter and one that thrives."
+          "In low light, plants use water slowly, so overwatering is a much bigger risk than underwatering. Push a finger two inches into the soil. If it's still damp, wait.",
+          "Use pots with drainage holes, always. [[Terracotta pots|terracotta pots with saucers set]] are a good choice for beginners because the clay wicks extra moisture out of the soil. Empty the saucer if water is still sitting in it half an hour after watering."
         ]
       },
       {
-        "h": "Holiday plants and pets",
+        "h": "Pets and plants",
         "p": [
-          "The plants that show up in December aren't all pet-friendly. Amaryllis, holly and mistletoe are toxic to cats and dogs. Poinsettias are usually only mildly irritating, but still best kept out of reach. Christmas cactus is listed as non-toxic to cats and dogs by the ASPCA. Lilies, which show up in a lot of winter bouquets, are extremely dangerous to cats, even in small amounts.",
-          "When in doubt, check the ASPCA's toxic and non-toxic plant list before you buy, and call your vet if a pet chews something it shouldn't and seems unwell."
+          "If you have cats or dogs, stick with the spider plant and cast iron plant, or hang the others well out of reach in a [[macramé hanger|macrame plant hanger set]]. The ASPCA keeps a searchable list of toxic and non-toxic plants that's worth checking before you buy anything new. If a pet does chew a toxic plant and seems unwell, call your vet."
         ]
       },
       {
-        "h": "More ideas",
+        "h": "Signs a plant wants more light",
         "p": [
-          "Our [low-light plants guide](low-light-plants.html) is a nice thing to send along with a plant gift, and there are more picks on the [plants page](plants.html)."
+          "Long, stretched stems with big gaps between leaves, new leaves that come in smaller than the old ones, or a variegated plant like golden pothos losing its yellow streaks all mean the same thing: move it a little closer to the window. More plant picks are on our [plants page](plants.html)."
         ]
       }
     ],
-    "img": "banner-plants.jpg",
-    "alt": "Snake plant, succulents and a pothos cutting rooting in water on a sunny windowsill"
+    "img": "guide-low-light.jpg",
+    "alt": "A trailing pothos on a shelf in a softly lit kitchen"
   },
   {
     "slug": "cozy-winter-evening",
@@ -129,8 +86,8 @@
         ]
       }
     ],
-    "img": "banner-candles.jpg",
-    "alt": "Bundles of hand-dipped beeswax taper candles"
+    "img": "guide-winter-cabin.jpg",
+    "alt": "A mustard armchair by a crackling stone fireplace and a spinning record player, with snow falling outside under a full moon"
   },
   {
     "slug": "first-turntable-setup",
@@ -179,54 +136,8 @@
         ]
       }
     ],
-    "img": "guide-turntable.jpg",
-    "alt": "Rows of records in a record shop"
-  },
-  {
-    "slug": "low-light-plants",
-    "icon": "leaf",
-    "title": "Low-light houseplants that are hard to kill",
-    "summary": "Six forgiving plants for dim rooms, how to tell if they're happy, and which ones are safe around cats and dogs.",
-    "sections": [
-      {
-        "h": "First, what counts as low light",
-        "p": [
-          "Low light doesn't mean no light. It means a spot a few feet back from a window, a north-facing room, or a corner that never gets direct sun. A simple test: if you can comfortably read a book there during the day without a lamp, most of the plants below will cope. In a truly windowless room, add a [[full-spectrum grow light|full spectrum clip on grow light]] on a timer."
-        ]
-      },
-      {
-        "h": "The six we'd start with",
-        "p": [
-          "**[[Golden pothos|golden pothos live plant]].** The easiest trailing vine there is. It droops when it's thirsty and perks up within hours of a drink, so it basically tells you what it needs. Toxic to pets if chewed.",
-          "**[[Snake plant|snake plant live sansevieria]].** Stiff, upright leaves that look good on the floor or a low stand. It stores water in its leaves, so it would rather be ignored than fussed over. Water every two to four weeks and let the soil dry out completely between drinks. Toxic to pets.",
-          "**ZZ plant.** Glossy and nearly indestructible, with roots that store water like a snake plant's. It's slow-growing in low light, which also means it stays tidy. Toxic to pets.",
-          "**[[Spider plant|spider plant live]].** Arching striped leaves and little hanging plantlets you can snip and root in water. Safe for cats and dogs, which makes it the go-to if you have animals.",
-          "**Cast iron plant.** Named for how much neglect it takes. Dark, broad leaves and very slow growth. Also listed as non-toxic to cats and dogs.",
-          "**Peace lily.** White flowers even in fairly low light, and like pothos it droops dramatically when dry. Toxic to pets."
-        ]
-      },
-      {
-        "h": "Watering: the mistake that kills most plants",
-        "p": [
-          "In low light, plants use water slowly, so overwatering is a much bigger risk than underwatering. Push a finger two inches into the soil. If it's still damp, wait.",
-          "Use pots with drainage holes, always. [[Terracotta pots|terracotta pots with saucers set]] are a good choice for beginners because the clay wicks extra moisture out of the soil. Empty the saucer if water is still sitting in it half an hour after watering."
-        ]
-      },
-      {
-        "h": "Pets and plants",
-        "p": [
-          "If you have cats or dogs, stick with the spider plant and cast iron plant, or hang the others well out of reach in a [[macramé hanger|macrame plant hanger set]]. The ASPCA keeps a searchable list of toxic and non-toxic plants that's worth checking before you buy anything new. If a pet does chew a toxic plant and seems unwell, call your vet."
-        ]
-      },
-      {
-        "h": "Signs a plant wants more light",
-        "p": [
-          "Long, stretched stems with big gaps between leaves, new leaves that come in smaller than the old ones, or a variegated plant like golden pothos losing its yellow streaks all mean the same thing: move it a little closer to the window. More plant picks are on our [plants page](plants.html)."
-        ]
-      }
-    ],
-    "img": "guide-low-light.jpg",
-    "alt": "A trailing pothos on a shelf in a softly lit kitchen"
+    "img": "guide-turntable-cabin.jpg",
+    "alt": "A record player and a stack of cassettes beside a plaid couch and a mug of coffee, with a misty forest outside the window"
   },
   {
     "slug": "incense-and-candles",
@@ -274,5 +185,94 @@
     ],
     "img": "guide-incense-candles.jpg",
     "alt": "Two lit candles beside oil bottles on a bed"
+  },
+  {
+    "slug": "gifts-for-plant-lovers",
+    "icon": "leaf",
+    "title": "Gifts for plant people (with pet-safe picks)",
+    "summary": "Easy plants, useful tools and pretty planters for the plant lover on your list, plus which popular gift plants to keep away from cats and dogs.",
+    "sections": [
+      {
+        "h": "Gifting a live plant in winter",
+        "p": [
+          "Live plants shipped in freezing weather can arrive chilled or damaged. If you're ordering one in winter, check the listing for cold-weather packaging, have it sent somewhere it won't sit on a cold doorstep, and unbox it as soon as it arrives. If that's not practical, gift a planter, a hanger or a tool instead. Plant people always find something to put in a nice pot."
+        ]
+      },
+      {
+        "h": "Easy plants that make good gifts",
+        "p": [
+          "**[[Spider plant|spider plant live]].** Cheerful, fast-growing and listed as non-toxic to cats and dogs by the ASPCA. The safest choice if you don't know whether they have pets.",
+          "**[[Golden pothos|golden pothos live plant]].** The easiest trailing plant there is, and great for beginners. Toxic to pets if chewed, so pick it for someone without animals or plan to hang it high.",
+          "**[[Snake plant|snake plant live sansevieria]].** Handsome, upright and almost impossible to overwater if you leave it alone. Also toxic to pets."
+        ]
+      },
+      {
+        "h": "Tools and pots they'll use every week",
+        "p": [
+          "A [[long-spout watering can|indoor watering can long spout]] is one of those things plant people rarely buy for themselves, and it makes watering shelves and hanging plants much tidier.",
+          "A [[soil moisture meter|soil moisture meter plants]] is a great pick for a beginner. Overwatering kills more houseplants than anything else, and this takes the guessing out of it.",
+          "[[Terracotta pots with saucers|terracotta pots with saucers set]] are always useful, and a [[macramé hanger set|macrame plant hanger set]] gets plants up off the floor and out of reach of pets. For someone in a dark apartment, a [[clip-on grow light|full spectrum clip on grow light]] can make the difference between a plant that survives winter and one that thrives."
+        ]
+      },
+      {
+        "h": "Gift plants and pets",
+        "p": [
+          "The plants that show up as gifts aren't all pet-friendly. Amaryllis, holly and mistletoe are toxic to cats and dogs. Poinsettias are usually only mildly irritating, but still best kept out of reach. Christmas cactus is listed as non-toxic to cats and dogs by the ASPCA. Lilies, which show up in a lot of winter bouquets, are extremely dangerous to cats, even in small amounts.",
+          "When in doubt, check the ASPCA's toxic and non-toxic plant list before you buy, and call your vet if a pet chews something it shouldn't and seems unwell."
+        ]
+      },
+      {
+        "h": "More ideas",
+        "p": [
+          "Our [low-light plants guide](low-light-plants.html) is a nice thing to send along with a plant gift, and there are more picks on the [plants page](plants.html)."
+        ]
+      }
+    ],
+    "img": "banner-plants.jpg",
+    "alt": "Snake plant, succulents and a pothos cutting rooting in water on a sunny windowsill"
+  },
+  {
+    "slug": "gifts-for-record-lovers",
+    "icon": "vinyl",
+    "title": "Gifts for the record lover in your life",
+    "summary": "Thoughtful gifts for someone just getting into vinyl and for the collector who has everything, plus a few small add-ons that always get used.",
+    "sections": [
+      {
+        "h": "Start with where they are",
+        "p": [
+          "Before you buy, figure out which camp they're in. Someone who doesn't own a turntable yet needs a complete, easy setup. Someone who already plays records every weekend will be happier with an album, a care item or something to store their collection in. If you're not sure, look for a turntable in their living room next time you visit."
+        ]
+      },
+      {
+        "h": "For someone starting from zero",
+        "p": [
+          "The simplest gift is a turntable with a built-in preamp plus a pair of powered speakers, so they can unbox it and play a record the same evening. The [[Audio-Technica AT-LP60X|audio-technica at-lp60x]] is fully automatic, which takes the nerves out of dropping the needle. Pair it with [[Edifier R1280T powered speakers|edifier r1280t powered bookshelf speakers]] and you've covered everything.",
+          "If you want something a step up that they'll grow with, the [[Fluance RT81|fluance rt81 turntable]] is a manual deck with a built-in preamp and a warm wood finish that fits a 70s room. Our [turntable setup guide](first-turntable-setup.html) is worth sending along with it.",
+          "One thing to skip: all-in-one suitcase players with speakers built into the lid. They look charming, but the heavy tonearm and cheap stylus can wear records faster, which is the opposite of what a new collector wants."
+        ]
+      },
+      {
+        "h": "For the collector who has everything",
+        "p": [
+          "An album is always welcome, but check their shelves first so you don't double up. Safe bets that many collections are missing: [[Joni Mitchell, Blue|joni mitchell blue vinyl]], [[Crosby, Stills & Nash|crosby stills nash debut vinyl]] and, for someone who likes newer music with a vintage feel, [[Khruangbin, Con Todo El Mundo|khruangbin con todo el mundo vinyl]].",
+          "Storage is the gift collectors rarely buy for themselves. A [[wooden record storage crate|wooden vinyl record storage crate]] keeps LPs standing upright, which is how they should be stored, and it doubles as decor."
+        ]
+      },
+      {
+        "h": "Small add-ons that always get used",
+        "p": [
+          "A [[carbon fiber record brush|carbon fiber vinyl record cleaning brush]] for a quick sweep before each side. A pack of [[outer record sleeves|vinyl record outer sleeves 12 inch]] to protect album covers from shelf wear. Both make good stocking stuffers or a little extra tucked in with a bigger gift."
+        ]
+      },
+      {
+        "h": "A note on care and placement",
+        "p": [
+          "If you're setting up a turntable as a surprise, keep it away from radiators, space heaters and sunny windows. Heat warps records, and winter is when most of us crank the heat. A solid, level surface away from the speakers will stop the needle skipping.",
+          "If it's for a birthday or a set date, check the delivery date shown on Amazon before you order. More ideas are on our [records](records.html) and [record players](record-players.html) pages."
+        ]
+      }
+    ],
+    "img": "banner-records.jpg",
+    "alt": "Shelves of vinyl records sorted alphabetically"
   }
 ]
