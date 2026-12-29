@@ -5,7 +5,19 @@
     "tagline": "Plants, vinyl, incense and slow living for a mellow home.",
     "amazon_tag": "fernandgroove-20",
     "pinterest_verify": "c71b2da7d9dfda5ff0a04e53aaf78822",
-    "channel_tags": {"pin": "fgpinterest-20", "ig": "fginstagram-20", "yt": "fgyoutube-20"}
+    "channel_tags": {
+      "pin": "fgpinterest-20",
+      "ig": "fginstagram-20",
+      "yt": "fgyoutube-20"
+    },
+    "favorites": [
+      "Audio-Technica AT-LP60X",
+      "Golden pothos (live plant)",
+      "Lava lamp",
+      "Chunky knit throw blanket",
+      "Satya Nag Champa",
+      "Himalayan salt lamp"
+    ]
   },
   "categories": [
     {
@@ -289,6 +301,192 @@
       ],
       "img": "banner-record-players.jpg",
       "alt": "A turntable in a candlelit room full of plants"
+    }
+  ],
+  "looks": [
+    {
+      "slug": "foggy-pnw-cabin",
+      "title": "The foggy Pacific Northwest cabin",
+      "video": "From our 1-hour Foggy 90s Cabin in the Pacific Northwest",
+      "img": "guide-turntable-cabin.jpg",
+      "alt": "A record player and a stack of cassettes beside a plaid couch and a mug of coffee, with a misty forest outside the window",
+      "intro": "Plaid flannel, a record turning, ferns by the window and coffee that stays hot. Grey outside, warm inside.",
+      "items": [
+        {
+          "name": "Audio-Technica AT-LP60X turntable",
+          "blurb": "The easy, automatic turntable to start with. Press a button and the arm does the rest.",
+          "query": "audio-technica at-lp60x",
+          "icon": "turntable"
+        },
+        {
+          "name": "Powered bookshelf speakers",
+          "blurb": "Plug-and-play speakers with a built-in amp, so the turntable works without a separate stereo.",
+          "query": "edifier r1280t powered bookshelf speakers",
+          "icon": "turntable"
+        },
+        {
+          "name": "Plaid flannel throw blanket",
+          "blurb": "The single fastest way to make a couch feel like a cabin.",
+          "query": "plaid flannel throw blanket",
+          "icon": "cushion"
+        },
+        {
+          "name": "Buffalo check pillow covers",
+          "blurb": "Red-and-black check to match the blanket without trying too hard.",
+          "query": "buffalo check pillow covers",
+          "icon": "cushion"
+        },
+        {
+          "name": "Boston fern (live plant)",
+          "blurb": "Big, soft and happy in a bright, humid spot. Hang it by the window.",
+          "query": "boston fern live plant",
+          "icon": "leaf"
+        },
+        {
+          "name": "Enamel camp mugs",
+          "blurb": "Speckled enamel for the coffee-by-the-window part.",
+          "query": "speckled enamel camping mugs",
+          "icon": "candle"
+        }
+      ]
+    },
+    {
+      "slug": "snowy-mountain-cabin",
+      "title": "The snowy 80s mountain cabin",
+      "video": "From our 1-hour Snowy Night in an 80s Mountain Cabin",
+      "img": "look-mountain-cabin.jpg",
+      "alt": "A curved cream couch with a chunky knit blanket, two steaming mugs on a low wooden table and snowy pines outside the windows",
+      "intro": "Cream cushions, a chunky knit throw, a shaggy rug and two mugs of cocoa while the snow comes down.",
+      "items": [
+        {
+          "name": "Chunky knit throw blanket",
+          "blurb": "Thick, squishy and the centrepiece of the whole look.",
+          "query": "chunky knit throw blanket",
+          "icon": "cushion"
+        },
+        {
+          "name": "Cream shag area rug",
+          "blurb": "Soft underfoot and very 80s ski lodge.",
+          "query": "cream shag area rug",
+          "icon": "cushion"
+        },
+        {
+          "name": "Fabric drum floor lamp",
+          "blurb": "Warm, low light instead of the overhead. Use a warm-white bulb.",
+          "query": "linen drum shade floor lamp",
+          "icon": "lamp"
+        },
+        {
+          "name": "Stoneware mug set",
+          "blurb": "Heavy, earthy mugs for cocoa by the fire.",
+          "query": "stoneware mug set earth tones",
+          "icon": "candle"
+        },
+        {
+          "name": "Macramé plant hanger set",
+          "blurb": "Hang a fern or two in the window for that lodge-meets-70s mix.",
+          "query": "macrame plant hanger set",
+          "icon": "leaf"
+        },
+        {
+          "name": "Fluance RT81 turntable",
+          "blurb": "A step-up turntable with a warm wood base that suits a wood-paneled room.",
+          "query": "fluance rt81 turntable",
+          "icon": "turntable"
+        }
+      ]
+    },
+    {
+      "slug": "plant-filled-sunroom",
+      "title": "The plant-filled 70s sunroom",
+      "video": "From our 1-hour Thunderstorm in a 70s Sunroom",
+      "img": "look-sunroom.jpg",
+      "alt": "A rattan peacock chair with cushions, a big monstera and paper lanterns in a glass sunroom during a rainstorm",
+      "intro": "Monstera leaves, rattan, paper lanterns and a record spinning while it pours outside.",
+      "items": [
+        {
+          "name": "Monstera (live plant)",
+          "blurb": "The big-leaf statement plant. Bright, indirect light and a little patience.",
+          "query": "monstera deliciosa live plant",
+          "icon": "leaf"
+        },
+        {
+          "name": "Golden pothos (live plant)",
+          "blurb": "The easiest trailing plant there is. Let it spill off a shelf.",
+          "query": "golden pothos live plant",
+          "icon": "leaf"
+        },
+        {
+          "name": "Rattan peacock chair",
+          "blurb": "The 70s sunroom chair. Add a mustard or plum cushion.",
+          "query": "rattan peacock chair",
+          "icon": "cushion"
+        },
+        {
+          "name": "Paper lantern pendant lights",
+          "blurb": "Soft, round glow overhead for a few dollars each.",
+          "query": "paper lantern pendant light",
+          "icon": "lamp"
+        },
+        {
+          "name": "Rattan pendant lamp shade",
+          "blurb": "Woven light that throws patterned shadows on the walls.",
+          "query": "rattan pendant lamp shade",
+          "icon": "lamp"
+        },
+        {
+          "name": "Satya Nag Champa incense",
+          "blurb": "The classic. One stick, window cracked, record on.",
+          "query": "satya nag champa incense",
+          "icon": "smoke"
+        }
+      ]
+    },
+    {
+      "slug": "rainy-night-cabin",
+      "title": "The rainy-night cabin",
+      "video": "From our 1-hour Rainy Night in a 90s Pacific Northwest Cabin",
+      "img": "look-rainy-cabin.jpg",
+      "alt": "A plaid couch, a green banker’s lamp and a glowing wood stove, with an open book and a mug on the coffee table and rain on the windows",
+      "intro": "A green banker’s lamp, a plaid couch, a book and a cup of tea while the rain hammers the roof.",
+      "items": [
+        {
+          "name": "Green banker’s desk lamp",
+          "blurb": "The cozy reading light in the corner. Instantly old-cabin.",
+          "query": "green bankers desk lamp",
+          "icon": "lamp"
+        },
+        {
+          "name": "Plaid flannel throw blanket",
+          "blurb": "Throw it over the arm of the couch and leave it there all winter.",
+          "query": "plaid flannel throw blanket",
+          "icon": "cushion"
+        },
+        {
+          "name": "Snake plant (live plant)",
+          "blurb": "Handles dim corners and missed waterings. Perfect by a rainy window.",
+          "query": "snake plant live sansevieria",
+          "icon": "leaf"
+        },
+        {
+          "name": "Braided jute rug",
+          "blurb": "Warm texture on a wood floor.",
+          "query": "braided jute rug",
+          "icon": "cushion"
+        },
+        {
+          "name": "Flameless LED pillar candles",
+          "blurb": "The glow without the worry. Timers turn them on at dusk.",
+          "query": "flameless led pillar candles remote timer",
+          "icon": "candle"
+        },
+        {
+          "name": "Record cleaning brush",
+          "blurb": "Keep the records you play on rainy nights sounding clean.",
+          "query": "carbon fiber vinyl record cleaning brush",
+          "icon": "vinyl"
+        }
+      ]
     }
   ]
 }

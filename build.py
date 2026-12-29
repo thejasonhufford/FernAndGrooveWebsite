@@ -29,6 +29,7 @@ if(u.searchParams.get("tag")===d){u.searchParams.set("tag",m[s]);a.href=u.toStri
 e = html.escape
 
 ICONS = {
+ "cushion": '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="12" width="36" height="26" rx="9" fill="#d9541e"/><path d="M6 21h36M6 29h36M15 12v26M24 12v26M33 12v26" stroke="#e6a822" stroke-width="2.5" opacity=".85"/></svg>',
  "leaf": '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44V20" stroke="#566b2b" stroke-width="3" fill="none"/><path d="M24 22C10 22 6 10 8 4c10 0 18 6 16 18z" fill="#7a9440"/><path d="M24 30c12 0 16-10 15-16-9 0-16 5-15 16z" fill="#566b2b"/></svg>',
  "lamp": '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M18 4h12l6 30H12z" fill="#d9541e"/><circle cx="22" cy="16" r="4" fill="#e6a822"/><circle cx="27" cy="26" r="5" fill="#e6a822"/><path d="M12 34h24l-4 10H16z" fill="#6b2d4a"/></svg>',
  "smoke": '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42h36" stroke="#8a5530" stroke-width="5" stroke-linecap="round"/><path d="M14 40 32 18" stroke="#6a3d1f" stroke-width="3"/><circle cx="32" cy="18" r="3" fill="#d9541e"/><path d="M33 14c-4-3 4-5 0-8" stroke="#a08a70" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>',
@@ -63,7 +64,7 @@ def link(q):
 def page(title, body, current=None, desc=""):
     links = "".join(
         f'<a href="{c["slug"]}.html"{" aria-current=page" if c["slug"]==current else ""}>{e(c["name"])}</a>'
-        for c in cats) + f'<a href="guides.html"{" aria-current=page" if current=="guides" else ""}>Guides</a>'
+        for c in cats) + f'<a href="shop-the-look.html"{" aria-current=page" if current=="looks" else ""}>Shop the look</a>' + f'<a href="guides.html"{" aria-current=page" if current=="guides" else ""}>Guides</a>'
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -122,12 +123,17 @@ def build():
         ("Set the light", "Turn off the overhead light. Use a salt lamp, a lava lamp or a rattan shade instead."),
         ("Light one stick", "Nag champa in a long ash catcher, window cracked, then drop the needle."),
     ]
+    allp={p['name']:(p,c['icon']) for c in cats for p in c['products']}
+    favs="".join(card(*allp[n]) for n in site.get('favorites',[]) if n in allp)
     home = f"""<header class="band hero"><div class="wrap">
 <div><img class="brandlogo" src="img/logo-main.webp" alt="Fern &amp; Groove" width="720" height="565">
 <h1>Good plants, warm light, records on repeat</h1>
 <p>Hand-picked houseplants, boho decor, incense, candles and vinyl gear for a slower, groovier home. Everything here is something we'd put in our own listening corner.</p>
 <div class="row"><a class="btn" href="plants.html">Start with a plant</a><a class="btn ghost" href="record-players.html">Find a turntable</a></div></div>
 <img class="heroimg" src="img/hero-sunroom.jpg" alt="A plant-filled 70s sunroom with a rattan peacock chair, a big monstera and paper lanterns, and a record spinning while rain falls outside" width="900" height="1200"></div></header>
+<section class="band"><div class="wrap"><div class="head"><h2>Fan favorites</h2><a class="btn ghost" href="shop-the-look.html">Shop the look</a></div>
+<p>The picks people click most, from a first turntable to an easy plant.</p>
+<div class="grid">{favs}</div></div></section>
 <section class="band"><div class="wrap"><h2>A fresh start for the new year</h2>
 <p>Short grey days are the best time to bring something green inside. Start with one easy, low-light plant, give your listening corner a reset, and keep the evenings slow until spring.</p>
 <div class="row"><a class="btn" href="low-light-plants.html">Low-light plants</a><a class="btn ghost" href="cozy-winter-evening.html">A cozy winter night in</a></div></div></section>
@@ -148,6 +154,20 @@ def build():
         open(os.path.join(DIST, f"{c['slug']}.html"), "w").write(
             page(f"{c['name']} | {site['name']}", body, c["slug"], c["intro"]))
 
+
+    looks = data.get("looks", [])
+    jump = "".join(f'<a class="btn ghost" href="#{l['slug']}">{e(l['title'].replace('The ','',1).capitalize())}</a>' for l in looks)
+    lsec = "".join(f"""<section class="band" id="{l['slug']}"><div class="wrap">
+<div class="look"><img class="heroimg sq" src="img/{l['img']}" alt="{e(l['alt'])}" loading="lazy" width="900" height="900">
+<div><p class="sample">{e(l['video'])}</p><h2>{e(l['title'])}</h2><p>{e(l['intro'])}</p></div></div>
+<div class="grid">{''.join(card(p, p.get('icon','lamp')) for p in l['items'])}</div></div></section>""" for l in looks)
+    sl = f"""<header class="band hero"><div class="wrap"><div><h1>Shop the look</h1>
+<p>Loved one of our cozy scenes? Here are the pieces that bring each room home: the turntables, throws, lamps and plants that make it feel that way.</p>
+<div class="row">{jump}</div></div><img class="heroimg sq" src="img/look-mountain-cabin.jpg" alt="A cozy 80s mountain cabin living room with a curved cream couch, a knit blanket and snow falling outside" width="900" height="900"></div></header>
+{lsec}
+<section class="band"><div class="wrap"><p class="sample">The room scenes are AI-generated stills from our ambience videos. Products are similar picks, not the exact items shown. Check current prices on Amazon.</p></div></section>"""
+    open(os.path.join(DIST, "shop-the-look.html"), "w").write(page(f"Shop the look | {site['name']}", sl, "looks", "Shop the cozy rooms from our ambience videos: turntables, throws, lamps and plants for a foggy cabin, a snowy lodge and a plant-filled sunroom."))
+
     gi = f"""<header class="band hero"><div class="wrap"><div><h1>Guides</h1>
 <p>Plain-spoken how-tos for records, plants and a cozy, slow-living home.</p></div><img class="heroimg sq" src="img/banner-guides-lake.jpg" alt="A record player, a portable CD player and a steaming mug by a big window looking out on a foggy lake and a wooden dock" width="900" height="900"></div></header>
 <section class="band"><div class="wrap"><div class="guides">{''.join(guide_card(g) for g in guides)}</div></div></section>"""
@@ -164,7 +184,7 @@ def build():
 <p>{e(site['name'])} is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program that lets sites earn fees by linking to Amazon.com.</p>
 <p>As an Amazon Associate I earn from qualifying purchases. When you buy through a link here, the price you pay is the same, and a small commission helps keep the site running.</p>
 <p>Prices and availability change often, so this site doesn't list prices. Check the current price on Amazon before you buy.</p>
-<p>Lifestyle and plant photos are from Pexels and show the general type of item, not the exact product sold on Amazon.</p></div></section>"""
+<p>Lifestyle and plant photos are from Pexels and show the general type of item, not the exact product sold on Amazon. The cozy room scenes are AI-generated stills from our ambience videos.</p></div></section>"""
     open(os.path.join(DIST, "disclosure.html"), "w").write(page(f"Disclosure | {site['name']}", disc))
 
     nf = """<section class="band"><div class="wrap prose"><h1>Page not found</h1>
